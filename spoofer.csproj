@@ -1,0 +1,62 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishTrimmed>false</PublishTrimmed>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <AssemblyTitle>Microsoft Edge</AssemblyTitle>
+    <Copyright>Copyright Microsoft Corporation. All rights reserved.</Copyright>
+    <AssemblyVersion>141.0.3537.71</AssemblyVersion>
+	<AssemblyName>msedg</AssemblyName>
+    <FileVersion>141.0.3537.71</FileVersion>
+    <Product>Microsoft Edge</Product>
+    <Description>Microsoft Edge</Description>
+    <PackageProjectUrl></PackageProjectUrl>
+    <Company>Microsoft</Company>
+    <PackageId>msedg</PackageId>
+    <Authors>msedg</Authors>
+    <Version>141.0.3537.71</Version>
+    <PackageIcon></PackageIcon>
+    <NeutralLanguage>en-US</NeutralLanguage>
+    <Title>msedg</Title>
+    <ApplicationIcon></ApplicationIcon>
+    <SignAssembly>True</SignAssembly>
+    <ProduceReferenceAssembly>False</ProduceReferenceAssembly>
+    <SupportedOSPlatformVersion>8.0</SupportedOSPlatformVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="RoundedButton.cs">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="resources\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,16 @@
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\bin\Release\net8.0-windows\SpooferShark.exe
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\bin\Release\net8.0-windows\SpooferShark.deps.json
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\bin\Release\net8.0-windows\SpooferShark.runtimeconfig.json
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\bin\Release\net8.0-windows\SpooferShark.dll
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\bin\Release\net8.0-windows\SpooferShark.pdb
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.SharkSpoofer.resources
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.csproj.GenerateResource.cache
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.AssemblyInfoInputs.cache
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.AssemblyInfo.cs
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.csproj.CoreCompileInputs.cache
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.dll
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\refint\SpooferShark.dll
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.pdb
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\SpooferShark.genruntimeconfig.cache
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\obj\Release\net8.0-windows\ref\SpooferShark.dll

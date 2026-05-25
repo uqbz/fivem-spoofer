@@ -1,0 +1,2 @@
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\bin\Release\net8.0-windows8.0\win-x64\publish\win-x64\msedg.pdb
+D:\Desktop\abeco\kkkk\sorce spp\SpooferShark\bin\Release\net8.0-windows8.0\win-x64\publish\win-x64\msedg.exe
